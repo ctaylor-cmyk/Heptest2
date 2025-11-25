@@ -1,0 +1,13 @@
+﻿/*<meta />*/
+
+/* MadCap-Branding Templates:My Templates/Projects/Torrey.flprj/ */
+
+:root
+{
+	--Primary: #008016;
+	--Secondary: #ddd7d7;
+	--Dark: #000000;
+	--Lightest: #FFFFFF;
+	--FontFamily: Arial, Avenir, Myriad;
+	--LogoImage: url('../Images/Logo.png');
+}
